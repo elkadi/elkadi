@@ -26,12 +26,6 @@ I develop scientific software and intelligent computational solutions for:
 - Reproducible research
 - AI-powered scientific research infrastructure
 
-## 🚀 Featured Projects
-
-- [spec4ml_py](https://github.com/elkadi/spec4ml_py)
-- [spec4ml](https://github.com/elkadi/spec4ml)
-- [mach4ml](https://github.com/elkadi/mach4ml)
-
 
 ## 🤝 Collaboration
 
