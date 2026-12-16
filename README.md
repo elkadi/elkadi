@@ -29,11 +29,9 @@ I develop scientific software and intelligent computational solutions for:
 ## 🚀 Featured Projects
 
 - [spec4ml_py](https://github.com/elkadi/spec4ml_py)
-- [SpecML-Studio](https://github.com/elkadi/SpecML-Studio)
 - [spec4ml](https://github.com/elkadi/spec4ml)
 - [mach4ml](https://github.com/elkadi/mach4ml)
-- [SpecNormalizer](https://github.com/elkadi/SpecNormalizer)
-- [Multipanelled](https://github.com/elkadi/Multipanelled)
+
 
 ## 🤝 Collaboration
 
